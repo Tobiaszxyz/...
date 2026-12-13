@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100d18" />
+  <title>100 dni od poznania ✦</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+    :root{--bg:#100d18;--pink:#f0a8c4;--muted:#b9adbf;--white:#fff8fc}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;color:var(--white);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 0%,#4b2447 0%,#211529 38%,var(--bg) 75%);display:grid;place-items:center;overflow-x:hidden;padding:28px 16px}
+    body:before,body:after{content:"";position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(100px);opacity:.2;pointer-events:none;z-index:-1}
+    body:before{background:#e56caa;top:-180px;left:-120px}body:after{background:#8c6ce5;right:-170px;bottom:-180px}
+    .shell{width:min(760px,100%);text-align:center;position:relative}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:9px 15px;border:1px solid #ffffff20;background:#ffffff0b;border-radius:999px;color:#f4c8da;font-size:11px;letter-spacing:2.4px;text-transform:uppercase}
+    .dot{width:6px;height:6px;background:#f0a8c4;border-radius:50%;box-shadow:0 0 12px #f0a8c4}
+    h1{font-family:'Playfair Display',serif;font-size:clamp(43px,8vw,76px);line-height:1.04;font-weight:500;letter-spacing:-1.8px;margin:27px 0 12px}
+    h1 span{color:var(--pink);font-style:italic}
+    .subtitle{color:var(--muted);font-size:clamp(14px,2.5vw,17px);line-height:1.8;margin:0 auto;max-width:510px}
+    .counter{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:42px auto 22px;max-width:620px}
+    .unit{padding:22px 8px 18px;border:1px solid #ffffff19;background:linear-gradient(145deg,#ffffff12,#ffffff05);border-radius:20px;box-shadow:0 18px 50px #00000020;backdrop-filter:blur(12px)}
+    .number{font-variant-numeric:tabular-nums;font-size:clamp(32px,7vw,54px);font-weight:600;letter-spacing:-2px;line-height:1.1}
+    .label{margin-top:9px;color:#c7b9ca;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+    .note{color:#d5c6d4;font-size:13px;line-height:1.7;margin:24px auto 0;max-width:490px}
+    .note strong{color:#f4c3d8;font-weight:600}
+    .line{height:1px;width:90px;background:linear-gradient(90deg,transparent,#d88eaf,transparent);margin:32px auto}
+    .date{font-size:12px;color:#a99bad;letter-spacing:1.2px}
+    .footer{margin-top:45px;color:#817487;font-size:11px;letter-spacing:1px}
+    .heart{color:#e99abc;font-size:17px;vertical-align:-1px}
+    .celebration{display:none;margin:34px auto 0;padding:24px 20px;border:1px solid #e8a4c433;background:#e8a4c30d;border-radius:22px;max-width:550px;animation:rise .8s ease both}
+    .celebration h2{font-family:'Playfair Display',serif;font-size:clamp(29px,6vw,42px);font-weight:500;margin:0 0 10px;color:#f4c1d7}
+    .celebration p{color:#d8c8d6;font-size:14px;line-height:1.8;margin:0}
+    .done .counter{display:none}.done .celebration{display:block}
+    @keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+    @media(max-width:480px){.counter{gap:7px;margin-top:32px}.unit{padding:18px 4px 15px;border-radius:15px}.label{font-size:8px;letter-spacing:1.2px}h1{letter-spacing:-1px}.footer{margin-top:34px}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <main class="shell" id="page">
+    <div class="eyebrow"><span class="dot"></span> mały wielki moment</div>
+    <h1>Nasze <span>100 dni</span><br>od poznania</h1>
+    <p class="subtitle">Nie liczymy, ile jesteśmy razem. Świętujemy 100 dni od chwili, kiedy po raz pierwszy się poznaliśmy.</p>
+
+    <section class="counter" aria-label="Odliczanie do 100 dni">
+      <div class="unit"><div class="number" id="days">00</div><div class="label">dni</div></div>
+      <div class="unit"><div class="number" id="hours">00</div><div class="label">godzin</div></div>
+      <div class="unit"><div class="number" id="minutes">00</div><div class="label">minut</div></div>
+      <div class="unit"><div class="number" id="seconds">00</div><div class="label">sekund</div></div>
+    </section>
+
+    <section class="celebration" aria-live="polite">
+      <h2>100 dni! <span class="heart">♥</span></h2>
+      <p>Dziś mija dokładnie 100 dni od naszego pierwszego poznania. To nie 100 dni związku, tylko 100 dni od początku naszej wspólnej historii. I oby było ich jeszcze mnóstwo.</p>
+    </section>
+
+    <p class="note">Czasem jeden dzień staje się początkiem czegoś naprawdę <strong>wyjątkowego</strong>.</p>
+    <div class="line"></div>
+    <div class="date">13 GRUDNIA 2026 &nbsp; • &nbsp; 18:34</div>
+    <div class="footer">napisane z myślą o nas <span class="heart">♥</span></div>
+  </main>
+
+  <script>
+    // Moment, w którym wybija równe 100 dni od pierwszego poznania.
+    // Strefa Europe/Warsaw w grudniu to UTC+1.
+    const target = new Date('2026-12-13T18:34:00+01:00').getTime();
+    const page = document.getElementById('page');
+    const fields = {
+      days: document.getElementById('days'),
+      hours: document.getElementById('hours'),
+      minutes: document.getElementById('minutes'),
+      seconds: document.getElementById('seconds')
+    };
+    const pad = n => String(n).padStart(2, '0');
+    function update(){
+      const diff = target - Date.now();
+      if(diff <= 0){
+        page.classList.add('done');
+        Object.values(fields).forEach(el => el.textContent = '00');
+        return;
+      }
+      fields.days.textContent = pad(Math.floor(diff / 86400000));
+      fields.hours.textContent = pad(Math.floor(diff / 3600000) % 24);
+      fields.minutes.textContent = pad(Math.floor(diff / 60000) % 60);
+      fields.seconds.textContent = pad(Math.floor(diff / 1000) % 60);
+    }
+    update();
+    setInterval(update, 1000);
+  </script>
+</body>
+</html>
